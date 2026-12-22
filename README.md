@@ -77,10 +77,14 @@ Comparison videos also take longer with more clips and more time before and afte
 
 ## Example results
 
-Pictures from an example recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where.
+The full example recap is in [`examples/kalinskaya/`](examples/kalinskaya/): open [`index.html`](examples/kalinskaya/index.html) in a browser to see the home page, the serve page and the groundstrokes page, with their clips. GitHub shows the HTML as code, so download the folder or clone the repo first.
+
+Pictures from that recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where.
+
+![Serve from behind: tossing arm fully up, racket up with knees bent, racket drops behind, full reach off the ground](images/example-serve.jpg)
 
 ![Forehand: racket back early, racket drops low, wide low base, finish over the shoulder](images/example-forehand.jpg)
 
 ![Backhand from behind: racket back early, racket below the ball, contact about chest high, full high finish](images/example-backhand.jpg)
 
-These pictures are made from [Anna Kalinskaya Wimbledon Qualifying 2019](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm) by John Lees Edmondson, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were cropped, slowed and annotated, and are shared under the same licence.
+These pictures and the example recap are made from [Anna Kalinskaya Wimbledon Qualifying 2019](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm) by John Lees Edmondson, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were cropped, slowed and annotated, and are shared under the same licence.
