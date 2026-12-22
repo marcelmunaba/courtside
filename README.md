@@ -75,16 +75,36 @@ To speed it up:
 
 Comparison videos also take longer with more clips and more time before and after contact.
 
+A full analysis, from the prompt to the finished recap, took about 10 minutes for the 3.6-minute video in the example below.
+
 ## Example results
 
-The full example recap is in [`examples/kalinskaya/`](examples/kalinskaya/): open [`index.html`](examples/kalinskaya/index.html) in a browser to see the home page, the serve page and the groundstrokes page, with their clips. GitHub shows the HTML as code, so download the folder or clone the repo first.
+A test run in a fresh chat, with the video already downloaded. This was the whole prompt:
 
-Pictures from that recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where.
+> /courtside Analyse the serve and groundstrokes of the player in white with the white visor in `Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm`
 
-![Serve from behind: tossing arm fully up, racket up with knees bent, racket drops behind, full reach off the ground](images/example-serve.jpg)
+| | |
+|---|---|
+| Model | Claude Opus 5.5, medium effort |
+| Time | About 10 minutes, from the prompt to the finished recap |
+| Video | 3 min 37 s fan edit, 854 × 480, mostly crowd and walk-on shots |
 
-![Forehand: racket back early, racket drops low, wide low base, finish over the shoulder](images/example-forehand.jpg)
+What it found:
 
-![Backhand from behind: racket back early, racket below the ball, contact about chest high, full high finish](images/example-backhand.jpg)
+- **Serve:** 2 serves, one from behind and one from the front. Both show a deep racket drop, both feet off the ground at contact, and a landing on the left foot. It noticed the editor had slowed one clip, so it compared the two as a share of the motion. The other took 0.94 s from toss to contact.
+- **Groundstrokes:** 3 forehands from match play, plus a forehand and a two-handed backhand from what looks like the warm-up. 5 more strokes were too far away or unclear to judge. The racket was up and back early on every stroke it judged.
+- **What it couldn't see:** where any ball landed, the toss height, how far forward the toss went, and the serve type. It said so on the page instead of guessing.
 
-These pictures and the example recap are made from [Anna Kalinskaya Wimbledon Qualifying 2019](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm) by John Lees Edmondson, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were cropped, slowed and annotated, and are shared under the same licence.
+The recap it built is in [`examples/kalinskaya/`](examples/kalinskaya/), unedited. Open [`index.html`](examples/kalinskaya/index.html) in a browser to see the home, serve and groundstrokes pages with their clips. GitHub shows HTML as code, so download the folder or clone the repo first.
+
+Pictures from that recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where. A few circles sit slightly off the racket; they're left as the run made them.
+
+![Serve from behind: ball leaves the hand, tossing arm straight up, racket deep behind the back, full reach with both feet off the ground](images/example-serve.jpg)
+
+![Forehand from the front: racket up early, racket drops low, contact close to the hip, finish over the left shoulder](images/example-forehand.jpg)
+
+![Backhand from behind: racket set high early, head drops below the ball, chest-high contact with two hands, swing out to the right](images/example-backhand.jpg)
+
+Runs differ. The same prompt and video give a recap with the same structure and similar findings, but the frames picked, the circles, the timings and the wording change from run to run.
+
+The pictures and the example recap are made from [Anna Kalinskaya Wimbledon Qualifying 2019](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm) by John Lees Edmondson, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were cropped, slowed and annotated, and are shared under the same licence.
