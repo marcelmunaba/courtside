@@ -1,0 +1,14 @@
+{
+  "title": "From behind",
+  "from": -1.0,
+  "to": 0.3,
+  "clips": [
+    {"name": "You", "note": "August", "video": "me.mp4", "contact": 2.74, "crop": [374, 22, 638, 465]},
+    {"name": "Friend", "note": "Slow-motion clip", "video": "friend.mov", "contact": 1.57, "slow": 4, "starts": -0.28}
+  ],
+  "stops": [
+    {"t": -0.9, "title": "Ball leaves the hand", "text": "Your racket hangs low"},
+    {"t": -0.2, "title": "Racket up", "text": "Yours is up. Your friend is slightly ahead"},
+    {"t": 0, "title": "Contact", "text": "Both reach up, off the ground"}
+  ]
+}
