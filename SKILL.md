@@ -162,6 +162,8 @@ Rules:
 
 One self-contained page plus its media files. Design it for a phone first (390 px wide), and support dark mode.
 
+**Build it every time, without asking.** Every analysis ends with a recap page, even a short one. Don't ask whether to make it. Size it to what was measured: delete the sections there is no footage for, and put the limits on the page. Then create it as a private artifact and give the player the link. Say "created", not "published". Never share it publicly without asking. If no tool for private pages is available, deliver the folder instead.
+
 **Start from `template.html` in this skill's folder.** Copy it, replace every text in [brackets], fill in the data at the bottom, and delete sections there is no footage for, with their menu links. It has the design, the three tabs, the folded pictures, the toss chart and the court map. Keep the design the same from one recap to the next.
 
 **Home**
@@ -219,7 +221,7 @@ What to keep:
 - Tables turn into stacked rows on small screens. Keep them to 3 or 4 columns where you can, with a few words per cell.
 - A menu link to a folded section opens it.
 - When adding something, fit it into an existing section, and cut what it replaces.
-- If a tool for private web pages is available, use it. Otherwise deliver the folder. Never make it public without asking.
+- Open the page at 390 px before you hand it over, and fix what is wrong.
 
 **Wording:** short sentences, everyday words, "you". Lead with the answer. No filler praise: name the thing that is good.
 
