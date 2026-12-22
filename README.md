@@ -77,14 +77,10 @@ Comparison videos also take longer with more clips and more time before and afte
 
 ## Example results
 
-Pictures from a real recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where.
+Pictures from an example recap. Circles mark what to look at: green is good, orange could be better, red needs fixing, and white just shows where.
 
-![Serve that went in: toss, tossing arm up, racket ready, contact](images/serve-in.jpg)
+![Forehand: racket back early, racket drops low, wide low base, finish over the shoulder](images/example-forehand.jpg)
 
-![Serve into the net: toss, tossing arm up, left arm drops, contact](images/serve-net.jpg)
+![Backhand from behind: racket back early, racket below the ball, contact about chest high, full high finish](images/example-backhand.jpg)
 
-![One-handed backhand on a low wide ball: prepare, step in, contact, finish](images/backhand-deep.jpg)
-
-![A player and a traced figure of another player's serve, lined up 0.4 s before contact](images/pro-comparison.jpg)
-
-*Example using Carlos Alcaraz as the traced figure*
+These pictures are made from [Anna Kalinskaya Wimbledon Qualifying 2019](https://commons.wikimedia.org/wiki/File:Anna_Kalinskaya_Wimbledon_Qualifying_2019.webm) by John Lees Edmondson, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They were cropped, slowed and annotated, and are shared under the same licence.
