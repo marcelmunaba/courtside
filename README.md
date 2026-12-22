@@ -7,6 +7,8 @@
 
 A Claude skill that analyses tennis videos (serves, forehands, backhands, rallies) and turns them into an honest, phone-friendly recap with measured timing, comparison videos and a short practice plan.
 
+![A serve next to a traced stick figure of Carlos Alcaraz, beside the groundstrokes page of the recap on a phone](images/example-compare.webp)
+
 - `SKILL.md`: the instructions Claude follows.
 - `template.html`: the blank recap page. Claude copies it and fills it in, so every recap has the same design.
 - `tennis_tools.py`: the helper script (contact sheets, frame strips, motion search, toss fit, landing spots, step-by-step pictures, recap clips, traced ball paths, comparison videos).
