@@ -1,4 +1,9 @@
-<p align="center"><img src="logo/courtside-logo.svg" alt="courtside" width="420"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo/courtside-logo-dark.svg">
+    <img src="logo/courtside-logo.svg" alt="courtside" width="420">
+  </picture>
+</p>
 
 A Claude skill that analyses tennis videos (serves, forehands, backhands, rallies) and turns them into an honest, phone-friendly recap with measured timing, comparison videos and a short practice plan.
 
@@ -15,6 +20,8 @@ brew install ffmpeg   # or your system's package manager; only needed to make vi
 ```
 
 Copy this folder to `~/.claude/skills/courtside` for every project, or to `.claude/skills/courtside` for one project. Start a new session, then type `/courtside` or just share some footage.
+
+Each analysis ends with a phone-friendly recap page, created as a private artifact when your setup supports it, or as a folder otherwise. You don't have to ask for it.
 
 ## What to give it
 
