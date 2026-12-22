@@ -138,7 +138,7 @@ const PICS = {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 { // toss chart
   const el = $('#toss'), all = [...TOSS.in, ...TOSS.net];
-  if (!all.length) el.remove(); else {
+  if (!el) {} else if (!all.length) el.remove(); else {
     const top = Math.max(20, Math.ceil(Math.max(...all) / 20) * 20), low = Math.min(-20, Math.floor(Math.min(...all) / 20) * 20);
     const y = v => 110 + (top - v) / (top - low) * 330;
     let s = '<rect width="560" height="560" fill="#0e1b3f"/><g fill="#fff" font-size="20"><text x="36" y="56" font-size="24" font-weight="700">Toss height compared with your usual</text>';
@@ -152,7 +152,7 @@ const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [..
 }
 { // court map, 38 px per metre, net at the top
   const el = $('#map'), X = m => 30 + m * 38, Y = m => 34 + m * 38;
-  if (!BALLS.length) el.remove(); else {
+  if (!el) {} else if (!BALLS.length) el.remove(); else {
     const L = (a, b, c, d, w = 3) => `<path d="M${X(a)} ${Y(b)}L${X(c)} ${Y(d)}" stroke="#fff" stroke-width="${w}"/>`;
     const T = (x, y, t) => `<text x="${x}" y="${y}" font-size="17" font-weight="700" fill="#fff">${t}</text>`;
     let s = `<rect width="490" height="610" fill="#54784f"/><rect x="30" y="34" width="417" height="452" fill="#4a68b8"/>` + L(0, 0, 0, 11.89) + L(10.97, 0, 10.97, 11.89) + L(1.37, 0, 1.37, 11.89) + L(9.6, 0, 9.6, 11.89) + L(1.37, 6.4, 9.6, 6.4) + L(5.485, 0, 5.485, 6.4) + L(0, 11.89, 10.97, 11.89, 4) + L(-.4, 0, 11.4, 0, 6) + T(36, 22, 'Net') + T(90, 300, 'Service line') + T(90, 476, 'Baseline') + T(36, 592, 'Long');
@@ -168,7 +168,7 @@ $$('.pics').forEach(el => { // folded pictures
   $('.key', sec).innerHTML = '<b class="g">Green: good</b><b class="w">Orange: could be better</b><b class="r">Red: fix</b><b>White: just showing where</b>';
   el.innerHTML = p.map(([f, t, d]) => `<figure><div class="scroll" tabindex="0" aria-label="${t}, four moments"><img loading="lazy" src="${f}" alt="${t}: four moments with circles and labels"></div><figcaption><h3>${t}</h3>${d}</figcaption></figure>`).join('');
 });
-const V = ['home', 'serve', 'groundstrokes'];
+const V = ['home', 'serve', 'groundstrokes'].filter(v => $('#v-' + v));
 const show = () => { const n = V.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home'; V.forEach(v => $('#v-' + v).hidden = v !== n); $$('.top a').forEach(a => a.hash === '#' + n ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); $$('video').forEach(v => v.pause()); scrollTo(0, 0); };
 addEventListener('hashchange', show); show();
 document.addEventListener('click', e => { const a = e.target.closest('[data-go]'); if (!a) return; e.preventDefault(); const t = document.getElementById(a.dataset.go), d = $('.in>h2+details', t); if (d) d.open = true; t.scrollIntoView(); });

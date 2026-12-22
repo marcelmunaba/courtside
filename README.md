@@ -1,4 +1,4 @@
-# courtside
+<p align="center"><img src="logo/courtside-logo.svg" alt="courtside" width="420"></p>
 
 A Claude skill that analyses tennis videos (serves, forehands, backhands, rallies) and turns them into an honest, phone-friendly recap with measured timing, comparison videos and a short practice plan.
 
@@ -79,3 +79,5 @@ Pictures from a real recap. Circles mark what to look at: green is good, orange 
 ![One-handed backhand on a low wide ball: prepare, step in, contact, finish](images/backhand-deep.jpg)
 
 ![A player and a traced figure of another player's serve, lined up 0.4 s before contact](images/pro-comparison.jpg)
+
+*Example using Carlos Alcaraz as the traced figure*
