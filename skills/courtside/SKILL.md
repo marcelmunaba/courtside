@@ -7,10 +7,11 @@ description: Analyse tennis videos (serves, forehands, backhands, rallies) and t
 
 Goal: tell a player what the footage really shows, what to work on first, and make it easy to see for themselves.
 
-Two rules matter more than the rest:
+Three rules matter more than the rest:
 
 1. **Measure before you explain.** Never name a cause from one clip.
 2. **Say what the camera can't show.** "I can't tell from this angle" is a real finding.
+3. **Keep it short.** Measure a lot, show little. The player wants the finding, not the working.
 
 ## 1. Before you start
 
@@ -90,7 +91,7 @@ Grip, spin, wrist action and exact racket angle are usually not visible. Say so.
 - One serve is an example. Give the number of strokes behind every claim.
 - Separate three things in your wording: measured, estimated, and guessed.
 - Unusual is not wrong. Many styles work. Check whether good players do the same before calling it a fault.
-- When you were wrong, correct the page and say what changed.
+- When you were wrong, correct the page and tell the player in your reply. Don't keep a history of old mistakes on the page.
 - Finish with one main priority and at most three more. Each needs a drill and a number to track.
 - If the cause can't be seen, the next step is a better test. Example: film 10 tosses from the side and let them drop.
 
@@ -100,7 +101,7 @@ Grip, spin, wrist action and exact racket angle are usually not visible. Say so.
 - List differences as well as similarities.
 - Match the camera side. A clip from the other side makes the comparison confusing.
 - Line the clips up at **contact**.
-- Don't download footage of professionals or put it in files yourself. Watch it, describe it and link to it. If the user gives you their own recording, a short excerpt is fine for their private use. Remind them to remove it before sharing.
+- **Default: no real pro footage in the files.** Compare with a traced figure (see below), or describe the pro's motion and link the original clip. **Option: real pro footage.** If the user asks for it ("use the real clip", "include the pro footage"), you may put stills, short excerpts and comparison videos lined up at contact in the files. Take the footage from the user's own recording or a clip they point you to. Name the source and link the original. Tell the user that the page is no longer free of third-party footage, and remind them to remove it before the page or repo is shared publicly.
 
 ### Drawing a figure when there is no usable footage
 
@@ -133,31 +134,59 @@ One self-contained page plus its media files. Design it for a phone first (390 p
 
 **Home**
 
-- One-line verdict for each stroke, good news included
-- "What to work on, in this order": 3–4 items
+- One card per stroke: a verdict and one number, good news included
+- "What to work on, in this order": 3–4 items, one or two short sentences each
 
 **Serve page**
 
-1. Recap video
-2. Timing, good serves against misses
-3. Clips: good and missed
-4. Second serve
+1. Top: verdict, the counts in one line, one cue
+2. Recap video
+3. Good or net: the good and missed clips side by side, one small table, one takeaway
+4. Second serve: first against second in a table, then what to change
 5. Comparison: friends and pros in one section
-6. Progress over the months: one row per topic, with "not known" where that's true
-7. Practice plan
-8. All pictures, step by step
+6. Progress over the months: one row per topic, with "not known yet" where that's true
+7. Practice plan: each session, how to find the cause, what to track
+8. Step-by-step pictures, folded
 
 **Groundstrokes page**
 
-Depth and results, forehand, backhand, clips, practice plan.
+1. Top: verdict, the counts in one line, one cue, a map of where the balls landed
+2. Results: one table and the traced ball paths
+3. Where depth comes from: three short facts
+4. Clips, all in one section
+5. Over time
+6. Practice plan
+7. Step-by-step pictures, folded
 
-Rules:
+### Keep it short
+
+Aim for about 1,200 words for the whole page, all views together. Per section:
+
+- The heading states the finding: "Second serve: same motion, but you ease off at the end".
+- One video, picture or table carries it.
+- Two or three short sentences at most, then one line of small print if it's needed.
+
+What to cut:
+
+- **Repeats.** Each fact appears once. If the table shows it, the text doesn't repeat it. The home page may repeat the main finding.
+- **Single measurements.** Group them: "Contact: 0.84–0.86 s on good serves, 0.80–0.93 s on net balls" instead of one row per serve.
+- **Method.** How you measured belongs in one line at the end, not in every section.
+- **Descriptions of a video** that sits right above the text.
+- **File names and timestamps,** unless the player needs them to find a clip.
+- **Small sections.** Merge two that make the same point.
+
+What to keep:
+
+- Every video and picture. Fold long picture sets behind "Show all 9 serves" instead of deleting them.
+- The uncertainty. Shorter must not mean more certain: "doesn't seem to be the cause" may not become "isn't the cause". Keep the sample size when it's very small, such as "only one serve in June".
+
+### Other rules
 
 - Picture labels: green is good, orange could be better, red needs fixing. Always add words, not only colour.
 - Pick a clear poster image for each video, never a dimmed or blurred frame.
-- Tables turn into stacked rows on small screens.
-- Put the limits in a short note: how many strokes, how accurate, what can't be seen.
-- When adding something, fit it into an existing section before making a new one.
+- Tables turn into stacked rows on small screens. Keep them to 3 or 4 columns where you can, with a few words per cell.
+- A menu link to a folded section opens it.
+- When adding something, fit it into an existing section, and cut what it replaces.
 - If a tool for private web pages is available, use it. Otherwise deliver the folder. Never make it public without asking.
 
 **Wording:** short sentences, everyday words, "you". Lead with the answer. No filler praise: name the thing that is good.
@@ -170,7 +199,9 @@ Rules:
 - [ ] No claim about something the camera can't show
 - [ ] Home, detail pages and videos agree with each other
 - [ ] Captions checked on still frames
-- [ ] Page opened at 390 px: no sideways scrolling, all media loads
+- [ ] Read once only to cut: no fact twice, no section over three short sentences of text
+- [ ] Nothing became more certain when it got shorter
+- [ ] Page opened at 390 px: no sideways scrolling, all media loads, folded sections open
 - [ ] Edits really saved: search the file for the new text before publishing
 
 Clean up your own working files at the end, in a separate command from any edit. If a deletion is blocked, leave the files and tell the user.
