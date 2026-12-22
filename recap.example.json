@@ -1,0 +1,6 @@
+{
+  "strokes": [
+    {"label": "August", "video": "me.mp4", "contact": 2.74, "crop": [350, 20, 670, 465]},
+    {"label": "December, best serve", "video": "best.mov", "contact": 73.98, "crop": [1370, 270, 1530, 490], "slow": 5}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "title": "August, from behind  |  Went in",
+  "video": "me.mp4",
+  "crop": [350, 20, 670, 420],
+  "panels": [
+    {"t": 1.83, "label": "Toss",
+     "marks": [{"x": 487, "y": 358, "rx": 34, "ry": 34, "color": "white"}],
+     "notes": [["white", "Racket low: normal here"]]},
+    {"t": 2.10, "label": "Tossing arm up",
+     "marks": [{"x": 495, "y": 165, "rx": 24, "color": "green"}],
+     "notes": [["green", "Tossing arm fully up"]]},
+    {"t": 2.50, "label": "Racket ready",
+     "marks": [{"x": 437, "y": 208, "rx": 24, "ry": 34, "color": "white"}, {"x": 482, "y": 370, "rx": 42, "ry": 50, "color": "green"}],
+     "notes": [["white", "Racket up"], ["green", "Knees bent"]]},
+    {"t": 2.73, "label": "Contact",
+     "marks": [{"x": 533, "y": 90, "rx": 26, "ry": 34, "color": "green"}],
+     "notes": [["green", "High contact, full reach"]]}
+  ]
+}
